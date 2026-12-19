@@ -54,7 +54,7 @@ export default function Mindset() {
 
           {/* Visual + description */}
           <Reveal className="lg:col-span-5 lg:col-start-8">
-            <div className="grid grid-cols-12 gap-2 bg-white p-6" aria-hidden="true">
+            <div className="grid grid-cols-12 gap-2 bg-surface p-6" aria-hidden="true">
               {cells.map(({ x, y }) => {
                 const v = pattern(x, y);
                 return (

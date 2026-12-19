@@ -5,7 +5,7 @@ import { site } from "../config/siteconfig";
 export default function About() {
   const { about } = site;
   return (
-    <section id="about" className="bg-white py-28">
+    <section id="about" className="bg-surface py-28">
       <div className="mx-auto max-w-7xl px-6">
         <SectionHeading label="01 / ABOUT">Curiosity drives engineering.</SectionHeading>
 

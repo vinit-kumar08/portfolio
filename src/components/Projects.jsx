@@ -16,9 +16,9 @@ function ProjectImage({ p }) {
 function ProjectCard({ p, flip }) {
   return (
     <Reveal className="grid items-center gap-10 lg:grid-cols-12">
-      <div className={`group relative overflow-hidden bg-[#eef2fc] lg:col-span-7 ${flip ? "lg:order-2" : ""}`}>
+      <div className={`group relative overflow-hidden bg-tint lg:col-span-7 ${flip ? "lg:order-2" : ""}`}>
         <ProjectImage p={p} />
-        <span className="absolute left-4 top-4 bg-charcoal px-2 py-1 text-xs font-bold tracking-widest text-white">
+        <span className="absolute left-4 top-4 bg-ink px-2 py-1 text-xs font-bold tracking-widest text-white">
           {p.number}
         </span>
       </div>
@@ -41,7 +41,7 @@ function ProjectCard({ p, flip }) {
         {p.stack.length > 0 && (
           <ul className="mt-6 flex flex-wrap gap-2">
             {p.stack.map((t) => (
-              <li key={t} className="bg-white px-3 py-1 text-xs font-medium ring-1 ring-charcoal/10">{t}</li>
+              <li key={t} className="bg-surface px-3 py-1 text-xs font-medium ring-1 ring-charcoal/10">{t}</li>
             ))}
           </ul>
         )}
@@ -49,7 +49,7 @@ function ProjectCard({ p, flip }) {
         <div className="mt-8 flex flex-wrap gap-3">
           {p.github && (
             <a href={p.github} target="_blank" rel="noreferrer"
-               className="inline-flex items-center gap-2 bg-charcoal px-5 py-2.5 text-xs font-bold tracking-wider text-white transition hover:bg-cobalt">
+               className="inline-flex items-center gap-2 bg-ink px-5 py-2.5 text-xs font-bold tracking-wider text-white transition hover:bg-cobalt">
               GITHUB <ArrowUpRight size={14} />
             </a>
           )}
@@ -67,7 +67,7 @@ function ProjectCard({ p, flip }) {
 
 export default function Projects() {
   return (
-    <section id="projects" className="bg-white py-28">
+    <section id="projects" className="bg-surface py-28">
       <div className="mx-auto max-w-7xl px-6">
         <SectionHeading label="03 / SELECTED PROJECTS">From problems to possibilities.</SectionHeading>
         <div className="mt-20 space-y-28">

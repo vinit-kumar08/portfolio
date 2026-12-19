@@ -26,7 +26,7 @@ export default function Hero() {
             technology that solves meaningful real-world problems.
           </motion.p>
           <motion.div {...fade(0.3)} className="mt-10 flex flex-wrap gap-4">
-            <a href="#projects" className="inline-flex items-center gap-2 bg-cobalt px-6 py-3 text-sm font-bold tracking-wider text-white transition hover:bg-charcoal">
+            <a href="#projects" className="inline-flex items-center gap-2 bg-cobalt px-6 py-3 text-sm font-bold tracking-wider text-white transition hover:bg-orange">
               EXPLORE MY WORK <ArrowUpRight size={16} />
             </a>
             <a href="#contact" className="border border-charcoal px-6 py-3 text-sm font-bold tracking-wider transition hover:bg-charcoal hover:text-ivory">
@@ -45,15 +45,9 @@ export default function Hero() {
         </div>
 
         {/* Right: 3D + photo */}
-        <motion.div {...fade(0.2)} className="relative h-[420px] lg:col-span-5 lg:h-[620px]">
-          <div className="absolute inset-0 bg-[#eef2fc]" />
+        <motion.div {...fade(0.2)} className="relative h-105 lg:col-span-5 lg:h-155">
+          <div className="absolute inset-0 bg-tint" />
           <div className="absolute inset-0"><NeuralNetwork /></div>
-          <img
-            src={site.photo}
-            alt={`Portrait of ${site.name}`}
-            onError={(e) => (e.currentTarget.style.display = "none")}
-            className="absolute bottom-0 right-4 h-40 w-32 object-cover shadow-xl ring-4 ring-ivory sm:h-52 sm:w-40"
-          />
         </motion.div>
       </div>
 

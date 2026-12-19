@@ -82,7 +82,7 @@ export default function Contact() {
               </div>
 
               <button type="submit" disabled={status === "sending"}
-                className="inline-flex items-center gap-2 bg-cobalt px-6 py-3 text-sm font-bold tracking-wider text-white transition hover:bg-charcoal disabled:opacity-60">
+                className="inline-flex items-center gap-2 bg-cobalt px-6 py-3 text-sm font-bold tracking-wider text-white transition hover:bg-orange disabled:opacity-60">
                 {status === "sending" ? "SENDING…" : "SEND MESSAGE"} <ArrowUpRight size={16} />
               </button>
 

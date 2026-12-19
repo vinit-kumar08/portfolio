@@ -17,7 +17,7 @@ export default function Journey() {
   const [open, setOpen] = useState(site.journey.findIndex((j) => j.status === "current"));
 
   return (
-    <section id="journey" className="bg-white py-28">
+    <section id="journey" className="bg-surface py-28">
       <div className="mx-auto max-w-4xl px-6">
         <SectionHeading label="05 / MY JOURNEY">Still compiling. Always learning.</SectionHeading>
 

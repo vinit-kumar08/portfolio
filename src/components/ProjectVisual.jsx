@@ -3,8 +3,8 @@ import { Mic, Bell, Send, HeartPulse, Search } from "lucide-react";
 // Shared browser-window frame
 function Frame({ title, children }) {
   return (
-    <div className="flex h-full w-full items-center justify-center bg-[#eef2fc] p-6 sm:p-10">
-      <div className="w-full max-w-md overflow-hidden rounded-lg bg-white shadow-xl ring-1 ring-charcoal/10">
+    <div className="flex h-full w-full items-center justify-center bg-tint p-6 sm:p-10">
+      <div className="w-full max-w-md overflow-hidden rounded-lg bg-surface shadow-xl ring-1 ring-charcoal/10">
         <div className="flex items-center gap-1.5 border-b border-charcoal/10 px-3 py-2">
           <i className="h-2 w-2 rounded-full bg-orange" />
           <i className="h-2 w-2 rounded-full bg-charcoal/20" />
@@ -56,7 +56,7 @@ function Sehat() {
         <p className="ml-auto w-fit max-w-[80%] bg-cobalt px-3 py-2 text-white">
           I have a mild headache. What can I do?
         </p>
-        <p className="w-fit max-w-[85%] bg-[#eef2fc] px-3 py-2">
+        <p className="w-fit max-w-[85%] bg-tint px-3 py-2">
           I can share general guidance on rest, hydration, and when to see a doctor.
         </p>
         <p className="w-fit text-[10px] text-muted">General information only. Not a substitute for a doctor.</p>

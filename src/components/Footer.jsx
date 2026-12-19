@@ -2,7 +2,7 @@ import { site } from "../config/siteconfig";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-charcoal/10 bg-white py-12">
+    <footer className="border-t border-charcoal/10 bg-surface py-12">
       <div className="mx-auto flex max-w-7xl flex-col gap-6 px-6 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <p className="text-3xl font-extrabold tracking-tight">{site.name}<span className="text-orange">.</span></p>

@@ -8,6 +8,9 @@
   --color-charcoal: #202124;
   --color-muted: #6b6f76;
   --font-sans: "Inter", system-ui, sans-serif;
+  --color-surface: #ffffff;
+  --color-tint: #eef2fc;
+  --color-ink: #202124;
 }
 
 html { scroll-behavior: smooth; }
@@ -17,4 +20,15 @@ body { background: var(--color-ivory); color: var(--color-charcoal); font-family
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { animation: none !important; }
+}
+
+.dark {
+  --color-ivory: #14161a;
+  --color-surface: #1b1e23;
+  --color-tint: #1a2133;
+  --color-charcoal: #ecebe6;
+  --color-muted: #9aa0a8;
+  --color-ink: #3a3f47;
+  --color-cobalt: #4f7bf0;
+  color-scheme: dark;
 }

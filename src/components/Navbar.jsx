@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { site } from "../config/siteconfig.js";
+import ThemeToggle from "./ThemeToggle"
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
@@ -17,9 +18,12 @@ export default function Navbar() {
             </li>
           ))}
         </ul>
-        <button className="md:hidden" onClick={() => setOpen(!open)} aria-label="Toggle menu">
-          {open ? <X /> : <Menu />}
-        </button>
+        <div className="flex items-center gap-2">
+          <ThemeToggle />
+          <button className="md:hidden" onClick={() => setOpen(!open)} aria-label="Toggle menu">
+            {open ? <X /> : <Menu />}
+          </button>
+        </div>
       </nav>
       {open && (
         <ul className="flex flex-col gap-4 px-6 pb-6 md:hidden">
