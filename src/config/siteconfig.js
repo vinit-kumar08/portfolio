@@ -1,8 +1,8 @@
 export const site = {
   name: "Vinit",
-  email: "your-email@example.com",            // TODO
-  github: "https://github.com/your-username", // TODO
-  linkedin: "https://linkedin.com/in/your-id", // TODO
+  email: "vinitkumar25633@example.com",            // TODO
+  github: "https://github.com/vinit-kumar08", // TODO
+  linkedin: "https://www.linkedin.com/in/vinit-kumar-259152343/", // TODO
   photo: "/photo.jpg",
   available: true,
   nav: ["About", "Skills", "Projects", "Mindset", "Journey", "Contact"],
@@ -14,9 +14,9 @@ export const site = {
     philosophy:
       "Understand the problem first, then the tools. Good engineering starts with curiosity about why something works, not only how to make it run.",
     academic: [
-      { label: "Degree", value: "B.Tech / B.E. in Computer Science Engineering" }, // TODO: confirm
-      { label: "Institution", value: "Your College Name" },                        // TODO
-      { label: "Year", value: "Your Current Year" },                                // TODO
+      { label: "Degree", value: "B.Tech in Computer Science Engineering" }, // TODO: confirm
+      { label: "University", value: "I.K. Gujral Punjab Technical University" },                        // TODO
+      { label: "Year", value: "3rd" },                                // TODO
     ],
     learning: ["Deep Learning", "Generative AI", "Operating Systems", "System Architecture"],
   },
@@ -77,7 +77,7 @@ export const site = {
       stack: ["Gemini API", "Grok API"], // TODO: add the rest
       logo: "", 
       visual: "sehat",
-      github: "",
+      github: "https://github.com/SIC-Hackathon-ptu/EchoText-AI",
       live: "",
     },
     {
