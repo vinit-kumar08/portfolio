@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+/* css-lint-disable unknownAtRules */
+@theme {
+  --color-ivory: #F7F6F2;
+  --color-cobalt: #2457E6;
+  --color-orange: #FF7138;
+  --color-charcoal: #202124;
+  --color-muted: #6b6f76;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { background: var(--color-ivory); color: var(--color-charcoal); font-family: var(--font-sans); }
+
+@keyframes ticker { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { animation: none !important; }
+}
